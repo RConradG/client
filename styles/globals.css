@@ -24,3 +24,30 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Dark mode Wallet Wizard title */
+@media (prefers-color-scheme: dark) {
+  h1 {
+    background-image: linear-gradient(to right, #a78bfa, #f472b6, #8b5cf6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* Make transaction cards text more visible */
+  .transaction-card {
+    color: #e5e7eb; /* Tailwind gray-200 */
+  }
+}
+
+/* Light mode tweaks */
+.transaction-card {
+  color: #111827; /* Tailwind gray-900 for strong contrast */
+}
+
+.select-category {
+  background-color: #ffffff;   /* keep white */
+  color: #111827;             /* dark text for better readability */
+  border: 1px solid #d1d5db; /* Tailwind gray-300 */
+  border-radius: 0.375rem;    /* same as rounded in Tailwind */
+  padding: 0.5rem;
+}
